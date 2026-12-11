@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these calculations or data, please cite this software release."
+title: "AI Rack Structural Screening: Reproducibility Code and Data"
+type: software
+authors:
+  - family-names: Kumar
+    given-names: Nikhil
+    affiliation: Independent Researcher
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/NikhilNitrkl89/ai-rack-structural-screening"
+abstract: "Reproduces the calculations, results tables, and figures for the manuscript Screening Legacy Data Center Floors for Heavy Liquid-Cooled AI Racks. The study covers installation wheel loads, gravity screening, seismic support and anchorage demands, and an illustrative retrofit break-even comparison."
+keywords:
+  - data centers
+  - structural retrofit
+  - raised access floors
+  - equipment anchorage
+  - reproducible research
